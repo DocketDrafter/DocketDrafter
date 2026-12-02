@@ -1,0 +1,21 @@
+{
+  "name": "docketdrafter",
+  "owner": {
+    "name": "DocketDrafter",
+    "email": "support@docketdrafter.com"
+  },
+  "description": "DocketDrafter for Claude: your firm's drafting workspace",
+  "plugins": [
+    {
+      "name": "docketdrafter",
+      "source": "./plugins/docketdrafter",
+      "description": "Your firm's DocketDrafter drafting workspace in Claude, and, if you ask for it, a private record of the work behind each filing",
+      "category": "Legal",
+      "tags": [
+        "docketdrafter",
+        "legal-drafting",
+        "work-record"
+      ]
+    }
+  ]
+}
